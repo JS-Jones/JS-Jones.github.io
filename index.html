@@ -119,16 +119,16 @@
                     </div>
 
                     <div class="card" data-target="VR-Rehab">
-                        <div class="card-tag">VRTIGO / UR</div>
+                        <div class="card-tag">VR Clinical Tests</div>
                         <h3>VRTIGO / Movement &amp; Plasticity Lab</h3>
-                        <p>Work relating to movement, plasticity, and virtual-reality supported rehabilitation.</p>
+                        <p>Creating neurovestibular exams in VR to standardize assessment protocols.</p>
                         <span class="card-action">View Project Link →</span>
                     </div>
 
                     <div class="card" data-target="RITProjects">
-                        <div class="card-tag">Neurotech Exploration</div>
+                        <div class="card-tag">EEG/EMG Games</div>
                         <h3>Neurotech Exploration Team — RIT</h3>
-                        <p>Selected RIT projects exploring neurotechnology concepts and prototyping.</p>
+                        <p>Creating Brick Breaker games with neural interface integration.</p>
                         <span class="card-action">View Details →</span>
                     </div>
                 </div>
@@ -139,7 +139,7 @@
                 <h3 class="category-title">Research</h3>
                 <div class="grid">
                     <div class="card" data-target="CUBIT">
-                        <div class="card-tag">Clinical Research</div>
+                        <div class="card-tag">MRI/PET Research</div>
                         <h3>CUBIT</h3>
                         <p>Clinical research publications and collaborative studies.</p>
                         <span class="card-action">Read Publication →</span>
@@ -165,6 +165,15 @@
             <section class="category-section" data-category="unity">
                 <h3 class="category-title">Unity & Games</h3>
                 <div class="grid">
+
+                    <div class="card" data-target="MotionGamifiedPT">
+                        <div class="card-tag">Motion Labs</div>
+                        <h3>Motion Labs — Gamified Physical Therapy</h3>
+                        <p>Interactive, gamified therapy modules for patient engagement and rehabilitation.</p>
+                        <span class="card-action">View Demo →</span>
+                    </div>
+
+
                     <div class="card" data-target="VentureRush">
                         <div class="card-tag">Game Development</div>
                         <h3>Venture Rush</h3>
@@ -179,12 +188,7 @@
                         <span class="card-action">View Project →</span>
                     </div>
 
-                    <div class="card" data-target="MotionGamifiedPT">
-                        <div class="card-tag">Motion Labs</div>
-                        <h3>Motion Labs — Gamified Physical Therapy</h3>
-                        <p>Interactive, gamified therapy modules for patient engagement and rehabilitation.</p>
-                        <span class="card-action">View Demo →</span>
-                    </div>
+                    
                 </div>
             </section>
 
@@ -296,16 +300,18 @@
         const projectUrls = {
             'About': 'about.html',
             'VR-Rehab': 'https://youtu.be/als9t3aj5yU',
-            'LiveEEGVid': 'https://www.linkedin.com/posts/rhaddas_urochesterresearch-activity-7214553572863025152-w61s/',
+            'LiveEEGVid': 'https://youtu.be/pLctNduYrzg',
+            'RITProjects': 'https://www.nxtr.org/',
+            'MotionGamifiedPT': 'https://www.linkedin.com/posts/rhaddas_urochesterresearch-activity-7214553572863025152-w61s/',
             'TIPS': 'https://www.youtube.com/watch?v=FE8hY96s3IY',
-            'CUBIT': 'https://www.nature.com/articles/s41398-022-02153-z#citeas',
+            'CUBIT': 'https://doi.org/10.1038/s41398-022-02153-z',
             'URHungry': 'https://github.com/javac0f/URHungry',
             'SharkTank': 'https://github.com/JS-Jones/Shark-Tank-Analysis',
-            'VentureRush': 'https://www.youtube.com/watch?v=w_US6n5kK4g',
+            'VentureRush': 'https://www.roblox.com/games/7146431406/Venture-Rush',
             'GoodSoup': 'Dining App Overview - Dandy Hacks 2022.pdf',
             'StockAnalysis': 'excel.jpg',
             'EstateDataAnalaysis': 'The OCG Analytics Training Manual .pdf',
-            '3DModels': '3d.jpg',
+            'StudioXAurum': 'https://www.library.rochester.edu/projects/aurum-vr-alchemical-laboratory',
             'J2P': 'https://github.com/JS-Jones/J2Project',
             'J&J': 'DePuyInternship.pdf',
             'TIPS': 'https://www.youtube.com/watch?v=FE8hY96s3IY'
@@ -351,46 +357,112 @@
                     <p style="margin-top: 20px;">This project utilized advanced artifact rejection algorithms and cross-platform biometric hardware integration to deliver clean, actionable data to clinicians, neurophysiologists, and physical therapists. By differentiating between motor execution and true central nervous system inhibition, the system provides an objective tool for refining treatment plans in neurological rehabilitation, vestibular disorders, and balance training. Ultimately, this work establishes a robust framework for how high-density, minimally invasive neural recording technologies can be leveraged outside of sedentary clinical environments to create interactive, closed-loop neurofeedback therapies. Moving forward, the next step is to integrate these real-time data pipelines into a custom microcontroller platform to build a fully mobile, low-latency closed-loop therapeutic system.</p>`,
                 'EEGAnalysis': `
                     <p>Complete EEG signal processing pipeline and analysis report with visualizations and findings.</p>`,
-                'VR-Rehab': `
-                    <h4>VRTIGO — Movement &amp; Plasticity Lab (University of Rochester)</h4>
-                    <p>I presented this work in the context of a BCI Field (Clinical) Engineer role, focusing first on the field component. Collaborating with Dr. Ania Busza at URMC, I developed and deployed a VR-based diagnostic tool to help distinguish central vs peripheral causes of vertigo in emergency settings.</p>
-                    <p>I designed the program in Unity and integrated it with an external control site to enable seamless data transfer, real-time analysis, and manual control outside the headset — a necessary feature for high-pressure clinical environments.</p>
-                    <p>The system incorporated six core neurological assessments: finger-to-target tests, nystagmus evaluation, test of skew, postural stability, the bucket test, and head/eye tracking tasks. Integrating these tests into VR provided a more objective, standardized assessment compared to traditional methods, especially valuable when clinicians have limited specialized experience.</p>
-                    <p>Initial user testing included 14 Emergency Department patients with suspected stroke or traumatic injury. While early trials showed longer assessment times and some perceptual inconsistencies, results aligned closely with standard diagnostics, indicating strong potential for clinical adoption. Based on clinician and patient feedback I am refining usability and accuracy; the next round of testing is scheduled for next month.</p>
+               'VR-Rehab': `
+                    <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+                        
+                        <div style="flex: 1; min-width: 300px;">
+                            <p style="margin-top: 0;">To address the critical diagnostic challenge of identifying posterior circulation strokes in high-pressure emergency settings, I collaborated with Dr. Ania Busza at the University of Rochester Medical Center's Movement & Plasticity Lab to develop and deploy VRTIGO, a VR-based diagnostic tool designed to differentiate central from peripheral causes of acute vertigo. Built using Unity, the platform transitions subjective, bedside neurovestibular exams into standardized digital metrics by integrating six core neurological assessments: finger-to-target, nystagmus evaluation, test of skew, postural stability, the subjective visual vertical (bucket test), and head/eye tracking tasks. To ensure clinical utility without disrupting emergency workflows, I developed an external control site interface, providing off-headset manual control, real-time data streaming, and automated analytical reports to assist non-specialist clinicians during critical triage windows.</p>
+                        </div>
+                        
+                        <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
+                            <img src="/FingerTap.gif" alt="VRTIGO VR Diagnostic Assessment Demo" style="width: 100%; max-width: 500px; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                        </div>
+                        
+                    </div>
+
+                    <p style="margin-top: 20px;">Initial clinical testing was successfully conducted on 14 Emergency Department patients presenting with suspected stroke or traumatic brain injury, demonstrating diagnostic accuracy that closely mirrored standard bedside examinations. While early trials highlighted technical challenges regarding prolonged assessment times and minor perceptual inconsistencies, these insights provided vital parameters for clinical hardware optimization. Leveraging this quantitative patient and clinician feedback, we are currently refining the user experience and improving tracking subroutines to enhance throughput and diagnostic precision ahead of the next phase of clinical trials.</p>
                 `,
                 'RITProjects': `
-                    <h4>Neurotech Exploration Team — RIT</h4>
-                    <p>Developed a biosignal-driven brick breaker game in Unity controlled via EEG, head locomotion, and EMG inputs. We used headsets such as the Unicorn Hybrid Black EEG and custom fabric electrodes with Myoware sensors to increase immersion and control fidelity.</p>
-                    <p>Results: gameplay responsiveness improved by ~30%, demonstrating that biosignal-based controls can be more intuitive and engaging. We aim to integrate these controls with an Arduino-controlled prosthetic hand, using CAD and 3D printing for enclosure prototyping.</p>
+                    <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+                        
+                        <div style="flex: 1; min-width: 300px;">
+                            <p style="margin-top: 0;">To demonstrate the viability of multimodal neural interfaces, I assisted in the development of a biosignal-driven "Brick Breaker" game in Unity that combines EEG, head locomotion, and EMG inputs for real-time control. We integrated high-fidelity consumer hardware, including the Unicorn Hybrid Black EEG headset, alongside custom-fabricated dry electrodes coupled with Myoware EMG sensors to capture subtle muscle contractions and neural intents.</p>
+                        </div>
+                        
+                        <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
+                            <img src="/NXT.png" alt="Multimodal Neural Interface Brick Breaker Demo" style="width: 100%; max-width: 500px; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                        </div>
+                        
+                    </div>
+
+                    <p style="margin-top: 20px;">The success of this software interface serves as the foundational control schema for our next phase of development: bridging the digital-to-physical divide. We are currently utilizing CAD modeling and 3D printing to prototype custom mechanical enclosures that will house an Arduino-controlled prosthetic hand, translating these optimized game-control algorithms into functional, real-world robotic articulation.</p>
                 `,
                 'CUBIT': `
-                    <h4>CUBIT — Clinical Neuroimaging Research</h4>
-                    <p>Spearheaded a multimodal neuroimaging study (MRI/PET) with 83 antidepressant-free participants (ages 18–65) to assess structural and metabolic changes related to depression and childhood trauma.</p>
-                    <p>Findings included reduced dorsolateral prefrontal cortex thickness, smaller amygdala volume, and heightened amygdala metabolism — potential biomarkers for treatment response in trauma-exposed individuals.</p>
+                    <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+                        
+                        <div style="flex: 1; min-width: 300px;">
+                            <p style="margin-top: 0;">During my research internship at Stony Brook University's CUBIT Laboratory, I authored a novel, multimodal imaging study alongside Dr. Christine DeLorenzo to investigate how a history of childhood trauma alters neurobiological structures and glucose metabolism in adults currently experiencing major depressive disorder (MDD). Utilizing simultaneous PET and structural MRI scans across a cohort of 80 depressed patients, I evaluated anatomical variations and metabolic rates within targeted corticolimbic regions of interest (ROIs). Our linear mixed model analysis revealed a significant inverse correlation between continuous childhood trauma severity and regional brain structure, specifically demonstrating that localized amygdala volumes were lower by 7.44 mm³ per point increase on the Childhood Trauma Questionnaire. <br>
+                                <br> This research culminated in a peer-reviewed manuscript published in Translational Psychiatry and was showcased at prominent industry forums, including the University of Rochester Research Expo and the Mapping Neuroreceptors at Work Conference. By successfully identifying these structural phenotypes within a depressed population, the study offers critical biological targets for early intervention and helps decrease diagnostic heterogeneity in psychiatric research. Building on these findings, my ongoing and future work aims to evaluate the availability of specialized clinical care for these patient cohorts and determine how targeted therapeutic interventions directly influence their long-term neural signal architectures.</p>
+                        </div>
+                        
+                        <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
+                            <img src="/Research1.png" alt="Multimodal PET/MRI Brain Structure Analysis Plot" style="width: 100%; max-width: 500px; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                        </div>
+                        
+                    </div>
+
+                    <p style="margin-top: 20px;">https://doi.org/10.1038/s41398-022-02153-z</p>
                 `,
                 'TIPS': `
-                    <h4>TIPS — Human-Computer Interaction Lab</h4>
-                    <p>This work demonstrates the clinical side of a Field Engineer role: research-driven, data-informed, and UX-focused. I helped build an adaptive ASL acquisition platform to support DHH children and their hearing parents.</p>
-                    <p>From analyzing 12 parent-child interactions, we found parents retained child attention 20% more when following gaze, but acted on those cues only ~16.62% of the time. To address this we added real-time feedback to the Tabletop Interactive Play System (TIPS), integrating object recognition and eye tracking to present ASL prompts and reinforce attention-maintaining strategies.</p>
-                    <p>After eight user tests, parent-reported satisfaction rose ~40% and we observed measurable language-acquisition gains. Current work explores GPT-driven dynamic ASL recommendations based on live feedback. I also research BCI approaches to detect auditory attention shifts (cocktail-party problem) using fewer EEG channels for practical deployment.</p>
-                `,
+                    <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+                        
+                        <!-- Main Content Column -->
+                        <div style="flex: 2; min-width: 300px;">
+                            <p style="margin-top: 0;">I assisted in the development, hardware integration, and software deployment of the Tabletop Interactive Play System (TIPS), an adaptive American Sign Language (ASL) acquisition platform designed for Deaf and Hard of Hearing (DHH) children and their hearing parents. Utilizing computer vision and machine learning frameworks, I worked on the software pipeline to incorporate hand posture and object recognition, enabling the system to track real-time toy interactions and child eye movements. When a child engages with an object, the system automatically runs a word generation algorithm that projects localized, context-aware ASL vocabulary prompts directly onto the interactive play surface. This creates an immersive, automated reinforcement loop that bridges physical play with language learning, allowing the system to operate dynamically without requiring an expert instructor in the room.</p>
+                        </div>
+                        
+                        <!-- Stacked Dual Image Column (On the Right Side) -->
+                        <div style="flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 15px;">
+                            <img src="/HCI.jpg" alt="Tabletop Interactive Play System (TIPS) Hardware Tracking Setup" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                        </div>
+                        
+                    </div>
+
+                    <p style="margin-top: 20px;">On the analytical side, I evaluated the behavioral dynamics of parent-child pairs to identify the specific visual communication barriers that limit early language acquisition. Quantitative analysis of twelve interactive dyads revealed a critical gap in native communication strategy: while parents successfully retained child attention 20% more when they followed their child's natural gaze cues, they actively recognized and capitalized on those cues only 16.62% of the time. To address this mismatch, we designed the system's real-time visual feedback to nudge parents toward these attention-maintaining behaviors, which subsequently led to a 40% increase in parent-reported system satisfaction and measurable language-acquisition gains across eight iterative user tests.</p>
+                    <img src="/Poster1.png" alt="Parent-Child Gaze Alignment Behavioral Data Plot" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                    `,
                 'J&J': `
-                    <h4>DePuy Synthes — Market Analysis & Reporting</h4>
-                    <p>Analyzed epidural injection and total knee arthroplasty trends using Tableau and Alteryx to evaluate potential pent-up demand following COVID-19. The analysis suggested divergent trends: EI decreased while TKA increased ~14% post-COVID through 2022, indicating shifting procedural preferences and implications for product positioning (e.g., VELYS robotics).</p>
+                   <p>To evaluate potential pent-up orthopedic demand following the pandemic, I leveraged Alteryx and Tableau to analyze massive internal and third-party data pipelines, focusing on contrasting clinical trends between epidural injections (EI) and total knee arthroplasty (TKA). As detailed in image_a4c066.png, this work was executed under our role as an internal consulting group dedicated to transforming complex financial and clinical datasets into highly accessible, strategic insights across all major branches of DePuy Synthes—including Trauma, CMF, Joint Reconstruction, Spine, and Sports/MiTek. My analysis successfully identified divergent market behaviors, revealing that while epidural injections decreased, total knee arthroplasty volumes surged by approximately 14% post-COVID through 2022. This critical spike indicated major macroeconomic shifts in patient prioritization and procedural preferences, delivering the corporate strategy team vital data to optimize downstream sales positioning and capital equipment targeting, such as for the VELYS Robotic-Assisted Solution.</p>
+                    <br>
+                    <p>Beyond the core data modeling, a significant portion of my responsibility involved democratizing these insights to bridge organizational communication gaps between marketing, engineering, and field sales teams. To ensure executive findings were actionable down to the local sales representative level, I spearheaded the comprehensive UX redesign of our internal XRAY dashboard site. This redesign focused on establishing a more user-friendly experience to help cross-functional teams efficiently locate relevant market trends, while simultaneously building a unified data structure across disparate databases. By standardizing internal terminology and partner definitions, this infrastructure work ensured absolute consistency in data reporting across the entire corporate hierarchy, allowing separate teams to yield identical, trusted analytical conclusions. Moving forward, the next step is to integrate predictive machine learning models into the XRAY pipeline to forecast regional arthroplasty demand based on real-time diagnostic imaging trends.</p>
                 `,
                 'MotionGamifiedPT': `
-                    <h4>Motion Labs — Mixed-Reality Rehabilitation</h4>
-                    <p>Led development of a VR rehabilitation program integrating motion capture, force-plate treadmills, and EEG to gamify therapy and provide real-time neuromuscular feedback. Implemented in Unity (C#) with Python components for data handling and reporting.</p>
-                    <p>Features included hand-tracking gameplay (catching virtual baseballs), EEG biofeedback reports for seven subjects, and combined analysis of EMG, motion-capture, and force-plate data to distinguish neural vs muscular inhibition.</p>
-                    <p>During deployment we addressed signal inconsistencies and motion-tracking delays, optimizing EEG preprocessing and reducing motion-capture latency to improve clinician-facing real-time feedback.</p>
-                `,
+                    <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+                        
+                        <!-- Main Content Column -->
+                        <div style="flex: 2; min-width: 300px;">
+                            <p style="margin-top: 0;">To establish a scalable architecture for multimodal neurorehabilitation, I led the engineering and deployment of a mixed-reality rehabilitation platform that seamlessly interfaces Vicon Motion Capture systems, Bertec force-plate treadmills, IMU sensors, wireless EEG arrays, and surface EMG sensors. Developed using Unity (C#) for the interactive graphics pipeline and Python for low-latency data handling, the system transforms traditional, repetitive physical therapy into an immersive, gamified experience where patients catch virtual baseballs to drive upper-limb recovery. A critical engineering focus during clinical deployment was managing the high data throughput across disparate biometric streams. I successfully minimized motion-tracking latency and eliminated signal inconsistencies, ensuring that clinicians received a stable, synchronized stream of real-time neuromuscular feedback.</p>
+                        </div>
+                        
+                        <!-- Single Image Column (On the Right Side) -->
+                        <div style="flex: 1; min-width: 250px; display: flex; justify-content: center;">
+                            <img src="/handtrack.JPG" alt="Mixed-Reality Neurorehabilitation Platform Interface Layout" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                        </div>
+                        
+                    </div>
+
+                    <p style="margin-top: 20px;">The physical implementation of this system allowed us to conduct deep neurophysiological assessments, including evaluating three patients recovering from shoulder injuries and generating comprehensive biofeedback reports across seven total subjects. I developed an analytical framework capable of isolating true central nervous system inhibition from peripheral myogenic (muscle) artifacts during active physical movement. This cross-platform integration translates raw microvolt and force data into objective metrics regarding patient focus, discomfort levels, and movement execution. Serving as a crucial bridge between the engineering and clinical teams, this work provides physical therapists and neurophysiologists with the precise, actionable data necessary to validate and refine targeted, closed-loop therapeutic plans. Moving forward, the next step is to open-source the hardware communication protocols to enable broader clinical adoption and multi-center collaborative research.</p>
+                    <video controls style="width: 100%; max-width: 800px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                            <source src="/MotionLabs.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    
+                    `,
                 'VentureRush': `
-                    <h4>Venture Rush</h4>
-                    <p>Engine simulations and gameplay prototypes demonstrating real-time systems and interactive mechanics.</p>
+                    <p>To showcase my capability in full-cycle game production, team leadership, and large-scale platform deployment, I led a multidisciplinary team of four to develop, launch, and market Venture Rush, an action-based obstacle racing game on the Roblox platform that has successfully amassed over 35,000 plays. Moving away from traditional, static obstacle course designs, I engineered a dynamic, high-performance gameplay architecture in Luau featuring 15 highly complex, scenic stages and a system of 29 unique playable characters. As the lead programmer and project manager, I not only built the core gameplay mechanics, custom physics routines, and responsive character selection frameworks, but also implemented the technical backbone for an underlying, environmental narrative hidden throughout the adventure runner to drive deeper player retention and engagement.</p>
+
+                    <p style="margin-top: 20px;">Beyond the software architecture, this project served as a comprehensive exercise in agile project management, product lifecycle execution, and targeted digital marketing. I coordinated development sprints across our team, balanced gameplay mechanics based on telemetry and user testing, and deployed organic marketing strategies to successfully build and scale our active player base. Managing the entire pipeline from initial concept to a live-service product taught me how to optimize network replication and control latency for thousands of concurrent users, while ensuring the code remained modular enough to support rapid content updates. Moving forward, the next step is to integrate a robust, analytics-driven live-ops pipeline to track real-time player churn and dynamically scale level difficulty based on global user performance data.</p>
+                    
+                    <div style="margin-top: 30px; display: flex; flex-direction: column; align-items: center;">
+                        <video controls style="width: 100%; max-width: 800px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                            <source src="/Roblox.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
                 `,
                 'StudioXAurum': `
                     <h4>Studio X — Aurum</h4>
-                    <p>Unity-based immersive experiences and XR research presentations.</p>
+                    <p>To demonstrate my expertise in spatial design and asset pipeline management, I served as the modeling lead for Project Aurum, an interactive virtual reality alchemical laboratory built in Studio X to introduce users to the capabilities of VR. I engineered over 15 custom 3D assets in Blender, optimizing polygon counts and textures to ensure high visual fidelity while strictly maintaining the frame rates required for comfortable VR immersion. Beyond asset creation, I integrated these models into the Unity Engine by writing custom C# scripts to handle real-time physics and object interactions, which successfully demystified advanced spatial hardware through a seamless, gamified UX design.</p>
                 `,
                 'GoodSoup': `
                     <h4>GoodSoup</h4>
