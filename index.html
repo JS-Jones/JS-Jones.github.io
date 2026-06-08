@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshua Jones | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-sticky">
+                <div class="profile-header">
+                                    <!-- REPLACE THE PORTFOLIO-HEADER WITH THIS STRUCTURE -->
+                    <!-- <header class="portfolio-header-j2p">
+                        <div class="center-text">
+                            <button class="button" id="buttonJ" onclick="toggleSelection('J')">J</button>
+                            <div class="vertical-text">
+                                <button class="button small-text" id="button2" onclick="toggleSelection('2')">2</button>
+                                <button class="button small-text" id="buttonP" onclick="toggleSelection('P')">P</button>
+                            </div>
+                        </div>
+                    </header> -->
+                    <h1>Joshua Jones</h1>
+                    <p class="subtitle">Neurotechnologist CNIM<br>Extended Reality Developer</p>
+                    
+                </div>
+
+                <nav class="toc-nav">
+                    <a href="index.html" class="nav-link active">Projects</a>
+                    <a href="resume.html" class="nav-link">Resume</a>
+                   
+                    
+                </nav>
+
+                <div class="social-footer">
+                    <a href="https://www.linkedin.com/in/joshua-s-jones" target="_blank" aria-label="LinkedIn">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                    </a>
+                    <a href="https://github.com/JS-Jones" target="_blank" aria-label="GitHub">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                    </a>
+                    <a href="mailto:joshuasamj@gmail.com" aria-label="Email">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m0 4l-8 5l-8-5V6l8 5l8-5v2z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <main class="portfolio-grid">
+            <header class="portfolio-header">
+                <h2>Project Portfolio</h2>
+                <p>A selective catalog of neurophysiology analysis, engineering models, and technical builds.<br>All projects have overlap between each category — feel free to explore them all.</p>
+            </header>
+
+            <!-- Category tabs -->
+            <div class="tabs" role="tablist" aria-label="Project categories">
+                <button class="tab-button active" role="tab" aria-selected="true" data-target="about">About</button>
+                <button class="tab-button" role="tab" aria-selected="false" data-target="neuro">Neuro / Clinical</button>
+                <button class="tab-button" role="tab" aria-selected="false" data-target="research">Research</button>
+                <button class="tab-button" role="tab" aria-selected="false" data-target="unity">Unity &amp; Games</button>
+                <button class="tab-button" role="tab" aria-selected="false" data-target="other">Other</button>
+            </div>
+
+
+            <!-- Neuro / Clinical -->
+            <!-- About (first tab) -->
+            <section class="category-section active" data-category="about">
+                <h3 class="category-title">About</h3>
+
+                <div class="about-content">
+                    <div class="about-text">
+                    <section id="about-me">
+                        <p>
+                            I am a <strong class="highlight">neurotechnologist, clinical specialist, and interactive developer</strong> dedicated to
+                            building systems at the intersection of human physiology and real-time computing. My expertise bridges clinical
+                            neurophysiology, advanced signal processing, and immersive software engineering, allowing me to develop <strong
+                                class="highlight">research platforms and interactive experiences</strong> that translate complex biodata into
+                            actionable solutions.
+                            </p>
+                            <p><br>
+                                With a strong foundation in real-time neural monitoring and <strong class="highlight">biopotential signal
+                                    processing</strong> (including EEG, SSEP, and MEP), I specialize in designing both hardware and software systems
+                                that interface directly with the human nervous system. My technical toolkit spans <strong class="highlight">embedded
+                                    microcontrollers and custom sensor design</strong> to full-scale application development using <strong
+                                    class="highlight">Unity, C#, and XR frameworks</strong>, backed by a proven track record of managing complex
+                                operations across multi-institutional networks.
+                            </p>
+                            <p><br>
+                                Driven by a passion for <strong class="highlight">applied human-computer interaction</strong>, I thrive in
+                                cross-functional roles—whether optimizing data pipelines for advanced neural interfaces or engineering
+                                rehabilitation-focused VR tools, I am focused on creating scalable solutions that <strong class="highlight">augment
+                                    human physiology</strong>.
+                            </p>
+
+                    </div>
+
+                    <div class="about-image">
+                        <img src="/Jones_Joshua_3.jpg" alt="Joshua Jones">
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Neuro / Clinical -->
+            <section class="category-section" data-category="neuro">
+                <h3 class="category-title">Neuro / Clinical</h3>
+                <div class="grid">
+                    <div class="card premium" data-target="LiveEEGVid">
+                        <div class="card-tag">EEG Analysis </div>
+                        <h3>Live EEG Display</h3>
+                        <p>Real-time EEG display for biopotential visualization.</p>
+                        <span class="card-action">Watch Video →</span>
+                    </div>
+
+                    <div class="card" data-target="VR-Rehab">
+                        <div class="card-tag">VRTIGO / UR</div>
+                        <h3>VRTIGO / Movement &amp; Plasticity Lab</h3>
+                        <p>Work relating to movement, plasticity, and virtual-reality supported rehabilitation.</p>
+                        <span class="card-action">View Project Link →</span>
+                    </div>
+
+                    <div class="card" data-target="RITProjects">
+                        <div class="card-tag">Neurotech Exploration</div>
+                        <h3>Neurotech Exploration Team — RIT</h3>
+                        <p>Selected RIT projects exploring neurotechnology concepts and prototyping.</p>
+                        <span class="card-action">View Details →</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Research -->
+            <section class="category-section" data-category="research">
+                <h3 class="category-title">Research</h3>
+                <div class="grid">
+                    <div class="card" data-target="CUBIT">
+                        <div class="card-tag">Clinical Research</div>
+                        <h3>CUBIT</h3>
+                        <p>Clinical research publications and collaborative studies.</p>
+                        <span class="card-action">Read Publication →</span>
+                    </div>
+
+                    <div class="card" data-target="TIPS">
+                        <div class="card-tag">HCI Lab</div>
+                        <h3>TIPS — HCI Lab</h3>
+                        <p>Human-Computer Interaction research and ASL learning tools.</p>
+                        <span class="card-action">View Demo →</span>
+                    </div>
+
+                    <div class="card" data-target="J&J">
+                        <div class="card-tag">Industry Report</div>
+                        <h3>J&amp;J — DePuy Synthes Report</h3>
+                        <p>Technical brief and instrumentation review from DePuy Synthes internship.</p>
+                        <span class="card-action">View Documentation →</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Unity & Games -->
+            <section class="category-section" data-category="unity">
+                <h3 class="category-title">Unity & Games</h3>
+                <div class="grid">
+                    <div class="card" data-target="VentureRush">
+                        <div class="card-tag">Game Development</div>
+                        <h3>Venture Rush</h3>
+                        <p>Engine simulations and gameplay prototypes.</p>
+                        <span class="card-action">Watch Gameplay →</span>
+                    </div>
+
+                    <div class="card" data-target="StudioXAurum">
+                        <div class="card-tag">Studio X</div>
+                        <h3>Studio X — Aurum</h3>
+                        <p>Unity Engine projects and immersive experiences (Studio X Aurum).</p>
+                        <span class="card-action">View Project →</span>
+                    </div>
+
+                    <div class="card" data-target="MotionGamifiedPT">
+                        <div class="card-tag">Motion Labs</div>
+                        <h3>Motion Labs — Gamified Physical Therapy</h3>
+                        <p>Interactive, gamified therapy modules for patient engagement and rehabilitation.</p>
+                        <span class="card-action">View Demo →</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Other -->
+            <section class="category-section" data-category="other">
+                <h3 class="category-title">Other</h3>
+                <div class="grid">
+                    <div class="card" data-target="StockAnalysis">
+                        <div class="card-tag">Personal</div>
+                        <h3>Personal Stock Market Dashboard</h3>
+                        <p>Custom dashboard and trackers for personal portfolio analysis.</p>
+                        <span class="card-action">View Image Asset →</span>
+                    </div>
+
+                    <div class="card" data-target="EstateDataAnalaysis">
+                        <div class="card-tag">Training</div>
+                        <h3>OCG Training Manual &amp; Tracker</h3>
+                        <p>Operational training materials and analytics tracker for OCG.</p>
+                        <span class="card-action">Open Playbook →</span>
+                    </div>
+
+                    <div class="card" data-target="GoodSoup">
+                        <div class="card-tag">Mobile</div>
+                        <h3>GoodSoup</h3>
+                        <p>Mobile food tracking app designed for campus dining networks.</p>
+                        <span class="card-action">View Brief →</span>
+                    </div>
+
+                    <div class="card" data-target="URHungry">
+                        <div class="card-tag">Web</div>
+                        <h3>URHungry Platform</h3>
+                        <p>Resource inventory and redistribution application supporting local community assets.</p>
+                        <span class="card-action">View Repository →</span>
+                    </div>
+
+                    <div class="card" data-target="BioHackathon">
+                        <div class="card-tag">Hackathon</div>
+                        <h3>Biomedical Data Science Hackathon</h3>
+                        <p>Team projects and solutions developed during the Biomedical Data Science Hackathon.</p>
+                        <span class="card-action">View Highlights →</span>
+                    </div>
+
+                    <div class="card" data-target="AGRST2023">
+                        <div class="card-tag">Regulatory Science</div>
+                        <h3>America's Got Regulatory Science Talent 2023</h3>
+                        <p>Participant project: "AI Regulation for Medical Devices" — proposed workflow improvements for FDA approval processes.</p>
+                        <span class="card-action">View Summary →</span>
+                    </div>
+
+                    <div class="card" data-target="TeachCS">
+                        <div class="card-tag">Education</div>
+                        <h3>Introductory Computer Science Teaching</h3>
+                        <p>Taught introductory computer science initiatives and study programs.</p>
+                        <span class="card-action">See Activities →</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Other -->
+            <!-- <section class="category-section" data-category="other">
+                <h3 class="category-title">Other</h3>
+                <div class="grid">
+                    <div class="card" onclick="expandButton('URHungry')">
+                        <div class="card-tag">Full-Stack Development</div>
+                        <h3>URHungry Platform</h3>
+                        <p>A consolidated resource inventory and redistribution application supporting local community assets.</p>
+                        <span class="card-action">View Repository →</span>
+                    </div>
+
+                    <div class="card" onclick="expandButton('GoodSoup')">
+                        <div class="card-tag">Mobile Engineering</div>
+                        <h3>GoodSoup Food Tracker</h3>
+                        <p>Nutritional logistics tracking suite designed for university dining networks.</p>
+                        <span class="card-action">View Brief →</span>
+                    </div>
+
+                    <div class="card" onclick="expandButton('3DModels')">
+                        <div class="card-tag">CAD / Prototyping</div>
+                        <h3>3D Component Modelling</h3>
+                        <p>Rendered hardware enclosures optimized for custom micro-controller integration arrays.</p>
+                        <span class="card-action">View Models →</span>
+                    </div>
+
+                    <div class="card" onclick="expandButton('J2P')">
+                        <div class="card-tag">Web Systems</div>
+                        <h3>This Website Source</h3>
+                        <p>An open-source clean layout emphasizing asynchronous content design architectures.</p>
+                        <span class="card-action">View Architecture →</span>
+                    </div>
+                </div>
+            </section> -->
+
+            <!-- Project detail panel (populated on card click) -->
+            <section id="project-detail" class="project-detail" aria-live="polite" hidden>
+                <div class="project-detail-card">
+                    <h3 id="detail-title"></h3>
+                    <p id="detail-subtitle" class="card-tag"></p>
+                    <div id="detail-body"></div>
+                    <div class="detail-actions">
+                            <button id="detail-open" class="button">Open Resource -></button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+        <script>
+        // Project URLs mapping (used by Open Resource button)
+        const projectUrls = {
+            'About': 'about.html',
+            'VR-Rehab': 'https://youtu.be/als9t3aj5yU',
+            'LiveEEGVid': 'https://www.linkedin.com/posts/rhaddas_urochesterresearch-activity-7214553572863025152-w61s/',
+            'TIPS': 'https://www.youtube.com/watch?v=FE8hY96s3IY',
+            'CUBIT': 'https://www.nature.com/articles/s41398-022-02153-z#citeas',
+            'URHungry': 'https://github.com/javac0f/URHungry',
+            'SharkTank': 'https://github.com/JS-Jones/Shark-Tank-Analysis',
+            'VentureRush': 'https://www.youtube.com/watch?v=w_US6n5kK4g',
+            'GoodSoup': 'Dining App Overview - Dandy Hacks 2022.pdf',
+            'StockAnalysis': 'excel.jpg',
+            'EstateDataAnalaysis': 'The OCG Analytics Training Manual .pdf',
+            '3DModels': '3d.jpg',
+            'J2P': 'https://github.com/JS-Jones/J2Project',
+            'J&J': 'DePuyInternship.pdf',
+            'TIPS': 'https://www.youtube.com/watch?v=FE8hY96s3IY'
+        };
+
+        function showProjectDetail(targetKey, cardEl) {
+            const detail = document.getElementById('project-detail');
+            const titleEl = document.getElementById('detail-title');
+            const subtitleEl = document.getElementById('detail-subtitle');
+            const bodyEl = document.getElementById('detail-body');
+            const openBtn = document.getElementById('detail-open');
+
+            // Extract info from card if available
+            const tag = cardEl.querySelector('.card-tag')?.innerText || '';
+            const title = cardEl.querySelector('h3')?.innerText || targetKey;
+            const short = cardEl.querySelector('p')?.innerText || '';
+
+            titleEl.textContent = title;
+            subtitleEl.textContent = tag;
+
+            // If we have a richer description mapping, use it; otherwise use the card paragraph plus placeholder
+            const longDescriptions = {
+                'LiveEEGVid': `
+                    <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+                        
+                        <div style="flex: 1; min-width: 300px;">
+                            <p style="margin-top: 0;">To bridge the gap between human movement and interactive neurofeedback, I analyzed 20-channel wireless Zeto EEG recordings from 7 healthy participants exposed to virtual stimuli, developing comprehensive clinical reports on specific wavelength activity, focus metrics, and discomfort levels. A key technical focus of this analysis was optimizing the signal-to-noise ratio by isolating true cortical neural inhibition from myogenic (muscle) artifacts—a critical challenge when recording during active physical movement. I then scaled this data integration by mapping live EEG shifts to a user executing a dynamic sway and balance task on a Bertec Computerized Dynamic Posturography (CDP) machine. By synchronizing the high-density wireless headset with the precision force plates of the Bertec system, I successfully demonstrated how real-time cortical tracking can visually map a patient's physical displacement.</p>
+                        </div>
+                        
+                        <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
+                            <img src="/EEG.png" alt="Live EEG and Bertec CDP Data Integration" style="width: 100%; max-width: 500px; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                        </div>
+
+                        <div style="margin-top: 30px; display: flex; flex-direction: column; align-items: center;">
+                        <video controls style="width: 100%; max-width: 800px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                            <source src="/EEGCar1.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                        
+                    </div>
+
+                    <p style="margin-top: 20px;">This project utilized advanced artifact rejection algorithms and cross-platform biometric hardware integration to deliver clean, actionable data to clinicians, neurophysiologists, and physical therapists. By differentiating between motor execution and true central nervous system inhibition, the system provides an objective tool for refining treatment plans in neurological rehabilitation, vestibular disorders, and balance training. Ultimately, this work establishes a robust framework for how high-density, minimally invasive neural recording technologies can be leveraged outside of sedentary clinical environments to create interactive, closed-loop neurofeedback therapies. Moving forward, the next step is to integrate these real-time data pipelines into a custom microcontroller platform to build a fully mobile, low-latency closed-loop therapeutic system.</p>`,
+                'EEGAnalysis': `
+                    <p>Complete EEG signal processing pipeline and analysis report with visualizations and findings.</p>`,
+                'VR-Rehab': `
+                    <h4>VRTIGO — Movement &amp; Plasticity Lab (University of Rochester)</h4>
+                    <p>I presented this work in the context of a BCI Field (Clinical) Engineer role, focusing first on the field component. Collaborating with Dr. Ania Busza at URMC, I developed and deployed a VR-based diagnostic tool to help distinguish central vs peripheral causes of vertigo in emergency settings.</p>
+                    <p>I designed the program in Unity and integrated it with an external control site to enable seamless data transfer, real-time analysis, and manual control outside the headset — a necessary feature for high-pressure clinical environments.</p>
+                    <p>The system incorporated six core neurological assessments: finger-to-target tests, nystagmus evaluation, test of skew, postural stability, the bucket test, and head/eye tracking tasks. Integrating these tests into VR provided a more objective, standardized assessment compared to traditional methods, especially valuable when clinicians have limited specialized experience.</p>
+                    <p>Initial user testing included 14 Emergency Department patients with suspected stroke or traumatic injury. While early trials showed longer assessment times and some perceptual inconsistencies, results aligned closely with standard diagnostics, indicating strong potential for clinical adoption. Based on clinician and patient feedback I am refining usability and accuracy; the next round of testing is scheduled for next month.</p>
+                `,
+                'RITProjects': `
+                    <h4>Neurotech Exploration Team — RIT</h4>
+                    <p>Developed a biosignal-driven brick breaker game in Unity controlled via EEG, head locomotion, and EMG inputs. We used headsets such as the Unicorn Hybrid Black EEG and custom fabric electrodes with Myoware sensors to increase immersion and control fidelity.</p>
+                    <p>Results: gameplay responsiveness improved by ~30%, demonstrating that biosignal-based controls can be more intuitive and engaging. We aim to integrate these controls with an Arduino-controlled prosthetic hand, using CAD and 3D printing for enclosure prototyping.</p>
+                `,
+                'CUBIT': `
+                    <h4>CUBIT — Clinical Neuroimaging Research</h4>
+                    <p>Spearheaded a multimodal neuroimaging study (MRI/PET) with 83 antidepressant-free participants (ages 18–65) to assess structural and metabolic changes related to depression and childhood trauma.</p>
+                    <p>Findings included reduced dorsolateral prefrontal cortex thickness, smaller amygdala volume, and heightened amygdala metabolism — potential biomarkers for treatment response in trauma-exposed individuals.</p>
+                `,
+                'TIPS': `
+                    <h4>TIPS — Human-Computer Interaction Lab</h4>
+                    <p>This work demonstrates the clinical side of a Field Engineer role: research-driven, data-informed, and UX-focused. I helped build an adaptive ASL acquisition platform to support DHH children and their hearing parents.</p>
+                    <p>From analyzing 12 parent-child interactions, we found parents retained child attention 20% more when following gaze, but acted on those cues only ~16.62% of the time. To address this we added real-time feedback to the Tabletop Interactive Play System (TIPS), integrating object recognition and eye tracking to present ASL prompts and reinforce attention-maintaining strategies.</p>
+                    <p>After eight user tests, parent-reported satisfaction rose ~40% and we observed measurable language-acquisition gains. Current work explores GPT-driven dynamic ASL recommendations based on live feedback. I also research BCI approaches to detect auditory attention shifts (cocktail-party problem) using fewer EEG channels for practical deployment.</p>
+                `,
+                'J&J': `
+                    <h4>DePuy Synthes — Market Analysis & Reporting</h4>
+                    <p>Analyzed epidural injection and total knee arthroplasty trends using Tableau and Alteryx to evaluate potential pent-up demand following COVID-19. The analysis suggested divergent trends: EI decreased while TKA increased ~14% post-COVID through 2022, indicating shifting procedural preferences and implications for product positioning (e.g., VELYS robotics).</p>
+                `,
+                'MotionGamifiedPT': `
+                    <h4>Motion Labs — Mixed-Reality Rehabilitation</h4>
+                    <p>Led development of a VR rehabilitation program integrating motion capture, force-plate treadmills, and EEG to gamify therapy and provide real-time neuromuscular feedback. Implemented in Unity (C#) with Python components for data handling and reporting.</p>
+                    <p>Features included hand-tracking gameplay (catching virtual baseballs), EEG biofeedback reports for seven subjects, and combined analysis of EMG, motion-capture, and force-plate data to distinguish neural vs muscular inhibition.</p>
+                    <p>During deployment we addressed signal inconsistencies and motion-tracking delays, optimizing EEG preprocessing and reducing motion-capture latency to improve clinician-facing real-time feedback.</p>
+                `,
+                'VentureRush': `
+                    <h4>Venture Rush</h4>
+                    <p>Engine simulations and gameplay prototypes demonstrating real-time systems and interactive mechanics.</p>
+                `,
+                'StudioXAurum': `
+                    <h4>Studio X — Aurum</h4>
+                    <p>Unity-based immersive experiences and XR research presentations.</p>
+                `,
+                'GoodSoup': `
+                    <h4>GoodSoup</h4>
+                    <p>Mobile food-tracking app designed for campus dining networks; prototyping and UX testing focused on adoption and user flow.</p>
+                `,
+                'URHungry': `
+                    <h4>URHungry Platform</h4>
+                    <p>Web-based resource inventory and redistribution platform supporting local community assets; full-stack prototype and deployment patterns.</p>
+                `,
+                'StockAnalysis': `
+                    <h4>Personal Stock Market Dashboard</h4>
+                    <p>Custom dashboards and tracking tools for portfolio analysis and visualization.</p>
+                `,
+                'EstateDataAnalaysis': `
+                    <h4>OCG Training Manual &amp; Tracker</h4>
+                    <p>Operational training materials and analytics tracker designed to support team onboarding and performance monitoring.</p>
+                `,
+                'BioHackathon': `
+                    <h4>Biomedical Data Science Hackathon</h4>
+                    <p>Team projects and rapid prototypes addressing biomedical data challenges; applied ML and signal-processing approaches.</p>
+                `,
+                'AGRST2023': `
+                    <h4>America's Got Regulatory Science Talent 2023</h4>
+                    <p>Participant project proposing AI regulation workflows for medical-device approval processes.</p>
+                `,
+                'TeachCS': `
+                    <h4>Introductory Computer Science Teaching</h4>
+                    <p>Taught introductory CS initiatives, curriculum development, and student mentoring.</p>
+                `,
+                'About': `
+                    <h4>About Me</h4>
+                    <p>I am a neurotechnologist and extended reality developer focused on neurophysiology analysis, engineering models, and immersive technical builds. I create research tools and interactive experiences that bridge clinical work and real-time systems.</p>
+                    <p>For a full bio and contact information, <a href="about.html">open the About page</a>.</p>
+                `
+            };
+
+            bodyEl.innerHTML = longDescriptions[targetKey] || ('<p>' + short + '</p>');
+
+            // Wire up open button
+            openBtn.onclick = function() {
+                const url = projectUrls[targetKey];
+                if (url) window.open(url, '_blank');
+            };
+
+            // Note: close button removed; detail panel is hidden when switching tabs.
+
+            // Insert the detail panel right after the clicked card's category section
+            const categorySection = cardEl.closest('.category-section');
+            if (categorySection) {
+                categorySection.insertAdjacentElement('afterend', detail);
+            }
+
+            detail.hidden = false;
+            // Scroll into view smoothly
+            detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // Confetti trigger kept
+        function celebrate() {
+            confetti({ particleCount: 120, spread: 80, origin: { y: 0.3, x: 0.2 } });
+        }
+
+        // Tabs and card click binding
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.tab-button');
+            const sections = document.querySelectorAll('.category-section');
+
+            function setActive(category) {
+                // Hide any open project detail when switching tabs
+                const existingDetail = document.getElementById('project-detail');
+                if (existingDetail) existingDetail.hidden = true;
+
+                tabs.forEach(t => {
+                    const isActive = t.dataset.target === category;
+                    t.classList.toggle('active', isActive);
+                    t.setAttribute('aria-selected', isActive ? 'true' : 'false');
+                });
+
+                sections.forEach(s => {
+                    s.classList.toggle('active', s.dataset.category === category);
+                });
+            }
+
+            const initial = document.querySelector('.tab-button.active')?.dataset.target || document.querySelector('.tab-button')?.dataset.target;
+            if (initial) setActive(initial);
+            tabs.forEach(tab => tab.addEventListener('click', () => setActive(tab.dataset.target)));
+
+            // Attach card click handlers using data-target
+            document.querySelectorAll('.card[data-target]').forEach(card => {
+                card.style.cursor = 'pointer';
+                card.addEventListener('click', () => {
+                    const key = card.getAttribute('data-target');
+                    showProjectDetail(key, card);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
